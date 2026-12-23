@@ -1,0 +1,19 @@
+{
+  "name": "Studio App Launcher",
+  "short_name": "Studio Apps",
+  "description": "Fast Android launcher for all Studio child apps with favorites and custom order.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#09090d",
+  "theme_color": "#09090d",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
