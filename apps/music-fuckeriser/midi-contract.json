@@ -1,0 +1,24 @@
+{
+  "plugin": "FUCKERISER",
+  "vendor": "SJK MUSIC",
+  "version": "2.0",
+  "controller": "Alesis Photon X25 (3-Layer)",
+  "masterBindings": {
+    "mix": { "paramKey": "master.mix", "vstParam": "Master Mix", "vstParamId": 24, "defaultCC": 1 },
+    "chaos": { "paramKey": "master.chaos", "vstParam": "Master Chaos", "vstParamId": 23 },
+    "output": { "paramKey": "master.outputGain", "vstParam": "Master Output", "vstParamId": 25 }
+  },
+  "slots": [
+    { "slot": 1, "layer": 1, "col": 1, "defaultKnobCC": 10, "defaultKnob2CC": 15, "defaultBtnCC": 101, "vstKnobParam": "Slot 1 Macro", "vstKnob2Param": "Slot 1 Macro 2", "vstBtnParam": "Slot 1 Button" },
+    { "slot": 2, "layer": 1, "col": 2, "defaultKnobCC": 11, "defaultKnob2CC": 16, "defaultBtnCC": 102, "vstKnobParam": "Slot 2 Macro", "vstKnob2Param": "Slot 2 Macro 2", "vstBtnParam": "Slot 2 Button" },
+    { "slot": 3, "layer": 1, "col": 3, "defaultKnobCC": 12, "defaultKnob2CC": 17, "defaultBtnCC": 103, "vstKnobParam": "Slot 3 Macro", "vstKnob2Param": "Slot 3 Macro 2", "vstBtnParam": "Slot 3 Button" },
+    { "slot": 4, "layer": 1, "col": 4, "defaultKnobCC": 13, "defaultKnob2CC": 18, "defaultBtnCC": 104, "vstKnobParam": "Slot 4 Macro", "vstKnob2Param": "Slot 4 Macro 2", "vstBtnParam": "Slot 4 Button" },
+    { "slot": 5, "layer": 1, "col": 5, "defaultKnobCC": 14, "defaultKnob2CC": 19, "defaultBtnCC": 105, "vstKnobParam": "Slot 5 Macro", "vstKnob2Param": "Slot 5 Macro 2", "vstBtnParam": "Slot 5 Button" },
+    { "slot": 6, "layer": 2, "col": 1, "defaultKnobCC": 20, "defaultKnob2CC": 25, "defaultBtnCC": 106, "vstKnobParam": "Slot 6 Macro", "vstKnob2Param": "Slot 6 Macro 2", "vstBtnParam": "Slot 6 Button" },
+    { "slot": 7, "layer": 2, "col": 2, "defaultKnobCC": 21, "defaultKnob2CC": 26, "defaultBtnCC": 107, "vstKnobParam": "Slot 7 Macro", "vstKnob2Param": "Slot 7 Macro 2", "vstBtnParam": "Slot 7 Button" },
+    { "slot": 8, "layer": 2, "col": 3, "defaultKnobCC": 22, "defaultKnob2CC": 27, "defaultBtnCC": 108, "vstKnobParam": "Slot 8 Macro", "vstKnob2Param": "Slot 8 Macro 2", "vstBtnParam": "Slot 8 Button" },
+    { "slot": 9, "layer": 2, "col": 4, "defaultKnobCC": 23, "defaultKnob2CC": 28, "defaultBtnCC": 109, "vstKnobParam": "Slot 9 Macro", "vstKnob2Param": "Slot 9 Macro 2", "vstBtnParam": "Slot 9 Button" },
+    { "slot": 10, "layer": 2, "col": 5, "defaultKnobCC": 24, "defaultKnob2CC": 29, "defaultBtnCC": 110, "vstKnobParam": "Slot 10 Macro", "vstKnob2Param": "Slot 10 Macro 2", "vstBtnParam": "Slot 10 Button" },
+    { "slot": 11, "layer": 3, "col": 1, "defaultKnobCC": 30, "defaultKnob2CC": 35, "defaultBtnCC": 111, "vstKnobParam": "Slot 11 Macro", "vstKnob2Param": "Slot 11 Macro 2", "vstBtnParam": "Slot 11 Button" }
+  ]
+}
