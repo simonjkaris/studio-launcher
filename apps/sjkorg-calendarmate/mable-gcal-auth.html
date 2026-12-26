@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>SJKORG-MABLETRACKER — Google Calendar Sign-In</title>
+<script src="https://accounts.google.com/gsi/client" async defer></script>
+<style>body{margin:0;background:#09090b;color:#f4f4f5;font-family:system-ui,Segoe UI,sans-serif;display:flex;align-items:center;justify-content:center;min-height:100vh;padding:20px}
+.box{max-width:380px;width:100%;background:#111114;border:1px solid #22d3ee55;border-radius:14px;padding:22px;text-align:center}
+h1{margin:0 0 8px;font-size:16px;color:#22d3ee;letter-spacing:.06em;text-transform:uppercase}
+p{margin:0 0 16px;font-size:13px;color:#a1a1aa}
+button{width:100%;padding:12px 16px;border:0;border-radius:9px;background:#22d3ee;color:#000;font-weight:900;font-size:13px;cursor:pointer}
+.err{margin-top:12px;color:#fda4af;font-size:12px}</style></head><body><div class="box">
+<h1>Connect Google Calendar</h1><p id="msg">Click below to connect your SJK LIFE calendar with SJKORG-MABLETRACKER.</p>
+<button id="go" type="button" title="Sign in with Google to link your SJK LIFE calendar">Continue with Google</button><div id="err" class="err"></div></div>
+<script>
+const p=new URLSearchParams(location.search),targetOrigin=p.get('origin')||'http://localhost:5294',force=p.get('force')==='1';
+const msg=document.getElementById('msg'),errEl=document.getElementById('err'),btn=document.getElementById('go');
+function sendBack(payload){try{window.opener&&window.opener.postMessage({type:'MABLE_GCAL_TOKEN',...payload},targetOrigin);}catch{}}
+function runAuth(promptMode,fromClick){
+  errEl.textContent='';
+  if(!window.google||!window.google.accounts||!window.google.accounts.oauth2){errEl.textContent='Loading Google Sign-In... click again in 1 second.';return;}
+  msg.textContent='Choose your Google account in the Google popup...';
+  const tc=window.google.accounts.oauth2.initTokenClient({
+    client_id:"597596508857-j8q6kf87kvcj5j90bksj23aas06av22m.apps.googleusercontent.com",
+    scope:'https://www.googleapis.com/auth/calendar',
+    callback:(resp)=>{
+      if(!resp||resp.error||!resp.access_token){const m=resp&&(resp.error_description||resp.error)||'Sign-in cancelled';errEl.textContent=m;if(fromClick)sendBack({error:m});return;}
+      const expiresAt=Date.now()+Math.max(60,(Number(resp.expires_in)||3500)-60)*1000;
+      sendBack({accessToken:resp.access_token,expiresAt});
+      msg.textContent='Connected! Returning to SJKORG-MABLETRACKER...';
+      setTimeout(()=>window.close(),250);
+    },
+    error_callback:(e)=>{const m=(e&&e.message)||'Click "Continue with Google" below to allow the Google sign-in popup.';errEl.textContent=m;if(fromClick)sendBack({error:m});}
+  });
+  tc.requestAccessToken({prompt:promptMode});
+}
+btn.onclick=()=>runAuth(force?'select_account':'',true);
+const wait=setInterval(()=>{if(window.google&&window.google.accounts&&window.google.accounts.oauth2){clearInterval(wait);runAuth(force?'select_account':'',false);}},220);
+</script></body></html>

@@ -1,0 +1,23 @@
+/* Vibe Studio Universal 2-Font & Edge-Alignment Theme (SJKORG / SJKORG-CALENDARMATEV2.1) */
+@keyframes vibeSgPulse { 0%, 100% { opacity: 1; filter: brightness(1); } 50% { opacity: 0.62; filter: brightness(1.32); } }
+:root {
+  --sg-accent: #22D3EE; --sg-header-color: #22D3EE; --sg-header-border: #27272A;
+  --sg-secondary-color: #FFFFFF; --sg-secondary-border: #27272A;
+  --sg-body-color: #F4F4F5; --sg-control-border: #22D3EE;
+  --sg-page-bg: #050507; --sg-box-bg: #09090D; --sg-border-color: #27272A;
+  --sg-radius: 3px; --sg-border-width: 1px;
+  --sg-display-font: 'Arial Black', 'Segoe UI Black', Impact, sans-serif; --sg-mono-font: 'Cascadia Mono', 'JetBrains Mono', 'Consolas', 'SFMono-Regular', ui-monospace, monospace;
+  --sg-header-font: 'Arial Black', 'Segoe UI Black', Impact, sans-serif; --sg-header-size: 22px; --sg-header-tracking: -0.02em;
+  --sg-secondary-font: 'Arial Black', 'Segoe UI Black', Impact, sans-serif; --sg-secondary-size: 12px;
+  --sg-body-font: 'Cascadia Mono', 'JetBrains Mono', 'Consolas', 'SFMono-Regular', ui-monospace, monospace; --sg-body-size: 12px;
+  --sg-ui-font: 'Cascadia Mono', 'JetBrains Mono', 'Consolas', 'SFMono-Regular', ui-monospace, monospace; --sg-ui-size: 11px; --fg: #22D3EE; --bg: #050507;
+}
+:where(html, body):not(#email-outer *) { background-color: var(--sg-page-bg); color: var(--sg-body-color); font-family: var(--sg-mono-font) !important; font-size: var(--sg-body-size); line-height: 1.45; -webkit-font-smoothing: antialiased; }
+:where(h1, .logo-line-1, .font-display):not(#email-outer *) { font-family: var(--sg-display-font) !important; font-weight: 900 !important; text-transform: uppercase !important; letter-spacing: var(--sg-header-tracking); line-height: 1;  }
+:where(h2, h3, .logo-line-2):not(#email-outer *) { font-family: var(--sg-display-font) !important; font-weight: 900 !important; text-transform: uppercase; letter-spacing: 0.04em; line-height: 1.15; }
+:where(button, select, th, [role="tab"]):not(#email-outer *) { font-family: var(--sg-mono-font) !important; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; line-height: 1.1; border-radius: var(--sg-radius);  }
+:where(input, textarea, td, p, li, pre, code):not([type="color"]):not(#email-outer *) { font-family: var(--sg-mono-font) !important; border-radius: var(--sg-radius); }
+:where(table, td, th):not(#email-outer *) { font-variant-numeric: tabular-nums; }
+:where([class*="text-[8"], [class*="text-[9"], [class*="text-[10"]):not(#email-outer *) { font-size: 11px !important; line-height: 1.2 !important; }
+:where(.rounded, .rounded-md, .rounded-lg, .rounded-xl):not(#email-outer *) { border-radius: var(--sg-radius); }
+::selection { background: var(--sg-accent); color: #000000; }

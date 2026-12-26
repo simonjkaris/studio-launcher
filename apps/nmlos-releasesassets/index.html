@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NML_OS // Catalogue</title>
+    <meta name="description" content="Nice Music Label Global Asset Library & Release Catalogue" />
+    <link id="vibe-app-favicon" rel="icon" type="image/svg+xml" href="./favicon.svg?v=1r13d92" />
+<link id="vibe-group-theme" rel="stylesheet" href="./vibe-theme.css?v=70c629d379" />
+  <script type="module" crossorigin src="./assets/index-PMKj0wmd.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-6KvmjtF7.css">
+</head>
+  <body>
+    <div id="app">
+      <header class="top-bar">
+        <div class="logo">
+          <div class="logo-line-1" style="cursor: pointer;">NICE MUSIC LABEL OS V2</div>
+          <div class="logo-line-2" style="cursor: pointer;">RELEASES &amp; ASSETS HUB V.2</div>
+          <button id="btn-back-catalogue" class="hidden" style="margin-top: 0.5rem; width: fit-content;">&lt; BACK</button>
+        </div>
+        <div class="controls">
+          <input type="text" id="search-input" placeholder="SEARCH (CAT, ARTIST, TITLE)..." />
+          <select id="filter-format">
+            <option value="ALL">ALL FORMATS</option>
+            <option value="VINYL">VINYL</option>
+            <option value="VINYL LP">VINYL LP</option>
+            <option value="DIGITAL ONLY">DIGITAL ONLY</option>
+            <option value="CASSETTE">CASSETTE</option>
+            <option value="COMPACT DISC">COMPACT DISC</option>
+          </select>
+          <select id="filter-status">
+            <option value="ALL">ALL STATUSES</option>
+            <option value="RELEASED">RELEASED</option>
+            <option value="UPCOMING">UPCOMING</option>
+            <option value="ARCHIVED">ARCHIVED</option>
+          </select>
+          <button id="btn-add">+ RELEASE</button>
+          <button id="btn-master-template" style="background: var(--fg); color: var(--bg);">MASTER TEMPLATE</button>
+          <button id="btn-general-assets" style="background: transparent; color: var(--fg);">[ NM GENERAL ASSETS ]</button>
+          <button id="btn-undo">UNDO</button>
+          <button id="btn-redo">REDO</button>
+          <button id="btn-import-export">DATA I/O</button>
+          <button id="btn-settings" style="background: transparent; color: var(--fg); font-size: 1.2rem; padding: 4px 10px; border: 1px solid var(--fg);">&#9881;</button>
+        </div>
+      </header>
+      <main id="catalogue-container"></main>
+      <main id="release-container" class="hidden"></main>
+      <main id="general-assets-container" class="hidden"></main>
+      <main id="settings-container" class="hidden"></main>
+      <footer id="audio-player" class="audio-player">
+        <button id="audio-play-pause">PLAY</button>
+        <div class="track-info">
+          <div id="audio-track-title" style="font-weight: bold;">NO TRACK SELECTED</div>
+          <div id="audio-track-meta" style="font-size: 0.75rem; opacity: 0.8;">---</div>
+        </div>
+        <div class="scrub-container" id="audio-scrub"><div class="scrub-fill" id="audio-scrub-fill"></div></div>
+        <div id="audio-time">00:00 / 00:00</div>
+      </footer>
+      <div id="io-modal" class="modal-overlay hidden">
+        <div class="modal-content">
+          <h2>RAW DATA I/O</h2>
+          <p>Import/Export raw JSON database. Modifying this directly overrides localStorage.</p>
+          <textarea id="io-textarea" rows="15" style="width:100%; margin: 1rem 0; font-family: monospace, sans-serif; background: #000; color: #0f0; border: 1px solid #0f0; padding: 10px;"></textarea>
+          <div class="form-actions">
+            <button id="io-export" style="margin-right: auto;">EXPORT TO FILE</button>
+            <button id="io-cancel">CANCEL</button>
+            <button id="io-save">SAVE &amp; OVERWRITE</button>
+          </div>
+        </div>
+      </div>
+      <div id="form-modal" class="modal-overlay hidden">
+        <div class="modal-content">
+          <h2 id="form-title">ADD RELEASE</h2>
+          <form id="release-form">
+            <div class="form-grid">
+              <div class="form-group"><label>CAT NUMBER</label><input type="text" id="form-cat" required /></div>
+              <div class="form-group"><label>UPC</label><input type="text" id="form-upc" /></div>
+              <div class="form-group"><label>ARTIST</label><input type="text" id="form-artist" required /></div>
+              <div class="form-group"><label>TITLE</label><input type="text" id="form-title-input" required /></div>
+              <div class="form-group"><label>RELEASE DATE</label><input type="date" id="form-date" /></div>
+              <div class="form-group">
+                <label>FORMAT</label>
+                <select id="form-format">
+                  <option value="CASSETTE">CASSETTE</option>
+                  <option value="COMPACT DISC">COMPACT DISC</option>
+                  <option value="VINYL LP">VINYL LP</option>
+                  <option value="DIGITAL ONLY">DIGITAL ONLY</option>
+                  <option value="BOOK+CD">BOOK+CD</option>
+                  <option value="BOOK+CASSETTE">BOOK+CASSETTE</option>
+                  <option value="TSHIRT">TSHIRT</option>
+                  <option value="STICKER">STICKER</option>
+                  <option value="MERCH">MERCH</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>STATUS</label>
+                <select id="form-status">
+                  <option value="RELEASED">RELEASED</option>
+                  <option value="UPCOMING">UPCOMING</option>
+                  <option value="ARCHIVED">ARCHIVED</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-grid full" style="margin-top: 1rem;">
+              <div class="form-group"><label>TRACKLIST (JSON ARRAY)</label><textarea id="form-tracklist" rows="3">[]</textarea></div>
+              <div class="form-group"><label>ASSETS (JSON OBJECT)</label><textarea id="form-assets" rows="3">{"coverFront":"","coverBack":"","pressPhotos":[],"mastersUrl":"","designAssetsUrl":""}</textarea></div>
+              <div class="form-group"><label>FINANCIALS (JSON OBJECT)</label><textarea id="form-financials" rows="3">{"wholesalePrice":0,"retailPrice":0,"productionExpenses":0,"unitsPressed":0,"unitsSold":0}</textarea></div>
+              <div class="form-group"><label>LINKS (JSON OBJECT)</label><textarea id="form-links" rows="3">{"bandcamp":"","discogs":"","spotify":""}</textarea></div>
+            </div>
+            <div class="form-actions">
+              <button type="button" id="form-cancel">CANCEL</button>
+              <button type="submit" id="form-save">SAVE RELEASE</button>
+            </div>
+          </form>
+        </div>
+      </div>
+      <div id="upc-modal" class="modal-overlay hidden" style="z-index: 9999;">
+        <div class="modal-content" style="border: 2px solid var(--fg); background: var(--bg); max-width: 800px; width: 90%;">
+          <h3 style="color: var(--fg); margin-bottom: 1rem; font-size: 1.2rem;">SELECT UPC MATCH</h3>
+          <div id="upc-results-container" style="display:flex; flex-direction:column; gap:0.5rem; margin-bottom: 1.5rem; max-height: 60vh; overflow-y: auto;"></div>
+          <div style="text-align: right;"><button id="btn-upc-cancel">[ CANCEL ]</button></div>
+        </div>
+      </div>
+    </div>
+  <a href="../../" style="position:fixed;right:10px;bottom:10px;z-index:2147483647;padding:6px 10px;border:2px solid #C8B6EE;background:#09090d;color:#C8B6EE;font:700 11px/1 'Cascadia Mono',Consolas,monospace;text-decoration:none;text-transform:uppercase;opacity:.92">← APPS</a></body>
+</html>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
+  <rect x="1" y="1" width="38" height="38" rx="9" fill="#081209" stroke="#2EFF00" stroke-opacity="0.6" stroke-width="1.5"/>
+  <path d="M9 6.5 H22 L27 11.5 V31.5 A2 2 0 0 1 25 33.5 H9 A2 2 0 0 1 7 31.5 V8.5 A2 2 0 0 1 9 6.5 Z" fill="#101E12" stroke="#2EFF00" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M22 6.5 V11.5 H27 Z" fill="#2EFF00" fill-opacity="0.4"/>
+  <path d="M14.8 20 V12.5 L22.2 11 V18.5" fill="none" stroke="#2EFF00" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M14.8 12.8 L22.2 11.3" stroke="#2EFF00" stroke-width="2.6" stroke-linecap="round"/>
+  <ellipse cx="13" cy="20.6" rx="2.4" ry="1.8" transform="rotate(-18 13 20.6)" fill="#2EFF00"/><ellipse cx="20.4" cy="19.1" rx="2.4" ry="1.8" transform="rotate(-18 20.4 19.1)" fill="#2EFF00"/>
+  <line x1="10.5" y1="25.5" x2="19.5" y2="25.5" stroke="#D4D4D8" stroke-width="1.5" stroke-linecap="round"/><line x1="10.5" y1="29" x2="17" y2="29" stroke="#71717A" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="28.2" cy="27.8" r="7.2" fill="#2EFF00" stroke="#09090B" stroke-width="1.4"/>
+  <text x="28.2" y="31.5" text-anchor="middle" fill="#09090B" font-size="10.5" font-weight="900" font-family="Arial, sans-serif">$</text>
+</svg>
