@@ -1,7 +1,7 @@
 {
   "name": "Studio App Launcher",
   "short_name": "Studio Apps",
-  "description": "24/7 Android launcher for Studio cloud & GitHub Pages child apps.",
+  "description": "24/7 auto-updating Android launcher for Studio cloud & GitHub Pages child apps.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
