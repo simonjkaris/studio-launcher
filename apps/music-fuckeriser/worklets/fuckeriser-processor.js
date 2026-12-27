@@ -28,7 +28,7 @@ class FuckeriserProcessor extends AudioWorkletProcessor {
     this.g = { cnt: 0, dropLeft: 0, dropTot: 1, chMask: 3, prick: 1, fCur: 1850, bpL: 0, lpL: 0, bpR: 0, lpR: 0, ph: 0, env: 0, spkL: 0, spkR: 0, pL: 0, pR: 0 };
     this.mv = { enabled: false, dacRateHz: 13500, ladderFuzz: 0.68, z80Jitter: 0.45, vocalTone: 0.58, amount: 1, chaosOn: true };
     this.m = { ph: 0, nextStep: 3, held: 0, env: 0, hp: 0, bp: 0, lp1: 0, lp2: 0 };
-    this.cdj = { enabled: false, mode: 'mt500', pitchPct: -18, grainMs: 26, grit: 0.68, jogStep: 0.35, sync: true, syncDiv: '1/8', amount: 1, chaosOn: true };
+    this.cdj = { enabled: false, mode: 'mt500', pitchPct: -18, grainMs: 26, grit: 0.68, jogStep: 0.35, skip: 0, sync: true, syncDiv: '1/8', amount: 1, chaosOn: true };
     this.c = {};
     this.lfos = [0, 1, 2].map((i) => ({ enabled: false, shape: ['sine', 'tri', 'saw'][i], rateHz: [1.5, 2.5, 0.8][i], sync: false, syncDiv: ['1/4', '1/8', '1/2'][i], depth: [0.65, 0.55, 0.6][i], smooth: [0.08, 0.05, 0.12][i], bipolar: true, chaosOn: true, targets: [], table: null }));
     this.bp = {
@@ -38,7 +38,7 @@ class FuckeriserProcessor extends AudioWorkletProcessor {
       gd: { intervalMs: 22, randomness: 0.55, tonality: 0.62, freqHz: 1850 },
       mv: { dacRateHz: 13500, ladderFuzz: 0.68, z80Jitter: 0.45, vocalTone: 0.58 },
       mvSpam: { dacRateHz: 5200, ladderFuzz: 0.92, z80Jitter: 0.95, vocalTone: 0.78 },
-      cdj: { mode: 'mt500', pitchPct: -18, grainMs: 26, grit: 0.68, jogStep: 0.35, sync: true, syncDiv: '1/8', bpm: 120 }
+      cdj: { mode: 'mt500', pitchPct: -18, grainMs: 26, grit: 0.68, jogStep: 0.35, skip: 0, sync: true, syncDiv: '1/8', bpm: 120 }
     };
     this.mods = {}; this.eff = {}; this.st = {};
     for (const id of IDS) {
@@ -147,7 +147,7 @@ class FuckeriserProcessor extends AudioWorkletProcessor {
     bp.gd.intervalMs = this.modParam('grainDrop', 'intervalMs', this.gd.intervalMs, ch, gdOn); bp.gd.randomness = this.modParam('grainDrop', 'randomness', this.gd.randomness, ch, gdOn); bp.gd.tonality = this.modParam('grainDrop', 'tonality', this.gd.tonality, ch, gdOn); bp.gd.freqHz = this.modParam('grainDrop', 'freqHz', this.gd.freqHz, ch, gdOn); bp.amt.grainDrop = this.modParam('grainDrop', 'amount', this.gd.amount ?? 1, ch, gdOn);
     bp.mv.dacRateHz = this.modParam('megaVoice', 'dacRateHz', this.mv.dacRateHz, ch, mvOn); bp.mv.ladderFuzz = this.modParam('megaVoice', 'ladderFuzz', this.mv.ladderFuzz, ch, mvOn); bp.mv.z80Jitter = this.modParam('megaVoice', 'z80Jitter', this.mv.z80Jitter, ch, mvOn); bp.mv.vocalTone = this.modParam('megaVoice', 'vocalTone', this.mv.vocalTone, ch, mvOn); bp.amt.megaVoice = this.modParam('megaVoice', 'amount', this.mv.amount ?? 1, ch, mvOn);
     bp.cdj.mode = this.cdj.mode; bp.cdj.sync = this.cdj.sync !== false; bp.cdj.syncDiv = this.cdj.syncDiv || '1/8'; bp.cdj.bpm = Number(this.sf.bpm) || 120;
-    bp.cdj.pitchPct = this.modParam('cdjTransport', 'pitchPct', this.cdj.pitchPct, ch, cdjOn); bp.cdj.grainMs = this.modParam('cdjTransport', 'grainMs', this.cdj.grainMs, ch, cdjOn); bp.cdj.grit = this.modParam('cdjTransport', 'grit', this.cdj.grit, ch, cdjOn); bp.cdj.jogStep = this.modParam('cdjTransport', 'jogStep', this.cdj.jogStep, ch, cdjOn); bp.amt.cdjTransport = this.modParam('cdjTransport', 'amount', this.cdj.amount ?? 1, ch, cdjOn);
+    bp.cdj.pitchPct = this.modParam('cdjTransport', 'pitchPct', this.cdj.pitchPct, ch, cdjOn); bp.cdj.grainMs = this.modParam('cdjTransport', 'grainMs', this.cdj.grainMs, ch, cdjOn); bp.cdj.grit = this.modParam('cdjTransport', 'grit', this.cdj.grit, ch, cdjOn); bp.cdj.jogStep = this.modParam('cdjTransport', 'jogStep', this.cdj.jogStep, ch, cdjOn); bp.cdj.skip = this.modParam('cdjTransport', 'skip', this.cdj.skip ?? 0, ch, cdjOn); bp.amt.cdjTransport = this.modParam('cdjTransport', 'amount', this.cdj.amount ?? 1, ch, cdjOn);
     return bp;
   }
 

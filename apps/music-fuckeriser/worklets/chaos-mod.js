@@ -21,7 +21,8 @@ export const PARAM_DEFS = {
   pitchPct: [-100, 100, 1],
   grainMs: [13, 80, 1.3],
   grit: [0, 1, 1.2],
-  jogStep: [0, 1, 1.2]
+  jogStep: [0, 1, 1.2],
+  skip: [0, 1, 1.35]
 };
 
 export class ChaosEngine {
