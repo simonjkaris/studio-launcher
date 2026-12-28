@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-28T01:11:28.279Z",
+  "generatedAt": "2026-12-28T01:13:35.405Z",
   "lanIp": "192.168.0.101",
   "localMobileUrl": "http://192.168.0.101:3333/mobile/",
   "publishedUrl": "https://simonjkaris.github.io/studio-launcher/",
-  "lastPublishedAt": "2026-12-28T01:11:28.251Z",
+  "lastPublishedAt": "2026-12-28T01:13:35.340Z",
   "favorites": [],
   "order": [],
   "favOrder": [],
@@ -510,5 +510,5 @@
       "launchUrl": ""
     }
   ],
-  "buildVersion": "2026-12-28T01:11:28.251Z"
+  "buildVersion": "2026-12-28T01:13:35.340Z"
 }
