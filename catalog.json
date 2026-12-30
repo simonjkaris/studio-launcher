@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-28T12:06:45.080Z",
-  "lanIp": "192.168.129.181",
-  "localMobileUrl": "http://192.168.129.181:3333/mobile/",
+  "generatedAt": "2026-12-30T04:23:34.301Z",
+  "lanIp": "192.168.0.77",
+  "localMobileUrl": "http://192.168.0.77:3333/mobile/",
   "publishedUrl": "https://simonjkaris.github.io/studio-launcher/",
-  "lastPublishedAt": "2026-12-28T12:06:45.017Z",
+  "lastPublishedAt": "2026-12-30T04:23:34.176Z",
   "favorites": [],
   "order": [],
   "favOrder": [],
@@ -45,7 +45,7 @@
       "autoCloudUrl": "",
       "ghPageUrl": "https://simonjkaris.github.io/studio-launcher/apps/music-fuckeriser/",
       "cloudUrl": "https://simonjkaris.github.io/studio-launcher/apps/music-fuckeriser/",
-      "lanUrl": "http://192.168.129.181:5647/",
+      "lanUrl": "http://192.168.0.77:5647/",
       "hostType": "ghpages",
       "launchUrl": "https://simonjkaris.github.io/studio-launcher/apps/music-fuckeriser/"
     },
@@ -65,7 +65,7 @@
       "autoCloudUrl": "",
       "ghPageUrl": "https://simonjkaris.github.io/studio-launcher/apps/music-pluginsandmidi/",
       "cloudUrl": "https://simonjkaris.github.io/studio-launcher/apps/music-pluginsandmidi/",
-      "lanUrl": "http://192.168.129.181:5241/",
+      "lanUrl": "http://192.168.0.77:5241/",
       "hostType": "ghpages",
       "launchUrl": "https://simonjkaris.github.io/studio-launcher/apps/music-pluginsandmidi/"
     },
@@ -85,7 +85,7 @@
       "autoCloudUrl": "",
       "ghPageUrl": "https://simonjkaris.github.io/studio-launcher/apps/music-recordandsamples/",
       "cloudUrl": "https://simonjkaris.github.io/studio-launcher/apps/music-recordandsamples/",
-      "lanUrl": "http://192.168.129.181:5637/",
+      "lanUrl": "http://192.168.0.77:5637/",
       "hostType": "ghpages",
       "launchUrl": "https://simonjkaris.github.io/studio-launcher/apps/music-recordandsamples/"
     },
@@ -105,7 +105,7 @@
       "autoCloudUrl": "",
       "ghPageUrl": "https://simonjkaris.github.io/studio-launcher/apps/music-rhythmandtexture/",
       "cloudUrl": "https://simonjkaris.github.io/studio-launcher/apps/music-rhythmandtexture/",
-      "lanUrl": "http://192.168.129.181:5678/",
+      "lanUrl": "http://192.168.0.77:5678/",
       "hostType": "ghpages",
       "launchUrl": "https://simonjkaris.github.io/studio-launcher/apps/music-rhythmandtexture/"
     },
@@ -145,7 +145,7 @@
       "autoCloudUrl": "",
       "ghPageUrl": "https://simonjkaris.github.io/studio-launcher/apps/nmlos-contractbuilder/",
       "cloudUrl": "https://simonjkaris.github.io/studio-launcher/apps/nmlos-contractbuilder/",
-      "lanUrl": "http://192.168.129.181:5173/",
+      "lanUrl": "http://192.168.0.77:5173/",
       "hostType": "ghpages",
       "launchUrl": "https://simonjkaris.github.io/studio-launcher/apps/nmlos-contractbuilder/"
     },
@@ -165,7 +165,7 @@
       "autoCloudUrl": "",
       "ghPageUrl": "https://simonjkaris.github.io/studio-launcher/apps/nmlos-grants-builder/",
       "cloudUrl": "https://simonjkaris.github.io/studio-launcher/apps/nmlos-grants-builder/",
-      "lanUrl": "http://192.168.129.181:5292/",
+      "lanUrl": "http://192.168.0.77:5292/",
       "hostType": "ghpages",
       "launchUrl": "https://simonjkaris.github.io/studio-launcher/apps/nmlos-grants-builder/"
     },
@@ -205,7 +205,7 @@
       "autoCloudUrl": "",
       "ghPageUrl": "https://simonjkaris.github.io/studio-launcher/apps/nmlos-newsletter/",
       "cloudUrl": "https://simonjkaris.github.io/studio-launcher/apps/nmlos-newsletter/",
-      "lanUrl": "http://192.168.129.181:5278/",
+      "lanUrl": "http://192.168.0.77:5278/",
       "hostType": "ghpages",
       "launchUrl": "https://simonjkaris.github.io/studio-launcher/apps/nmlos-newsletter/"
     },
@@ -245,7 +245,7 @@
       "autoCloudUrl": "",
       "ghPageUrl": "https://simonjkaris.github.io/studio-launcher/apps/nmlos-tapedubbing/",
       "cloudUrl": "https://simonjkaris.github.io/studio-launcher/apps/nmlos-tapedubbing/",
-      "lanUrl": "http://192.168.129.181:5173/",
+      "lanUrl": "http://192.168.0.77:5173/",
       "hostType": "ghpages",
       "launchUrl": "https://simonjkaris.github.io/studio-launcher/apps/nmlos-tapedubbing/"
     },
@@ -265,7 +265,7 @@
       "autoCloudUrl": "",
       "ghPageUrl": "https://simonjkaris.github.io/studio-launcher/apps/sjkorg-budgetbanksync/",
       "cloudUrl": "https://simonjkaris.github.io/studio-launcher/apps/sjkorg-budgetbanksync/",
-      "lanUrl": "http://192.168.129.181:5572/",
+      "lanUrl": "http://192.168.0.77:5572/",
       "hostType": "ghpages",
       "launchUrl": "https://simonjkaris.github.io/studio-launcher/apps/sjkorg-budgetbanksync/"
     },
@@ -285,7 +285,7 @@
       "autoCloudUrl": "",
       "ghPageUrl": "https://simonjkaris.github.io/studio-launcher/apps/sjkorg-calendarmate/",
       "cloudUrl": "https://simonjkaris.github.io/studio-launcher/apps/sjkorg-calendarmate/",
-      "lanUrl": "http://192.168.129.181:5281/",
+      "lanUrl": "http://192.168.0.77:5281/",
       "hostType": "ghpages",
       "launchUrl": "https://simonjkaris.github.io/studio-launcher/apps/sjkorg-calendarmate/"
     },
@@ -305,7 +305,7 @@
       "autoCloudUrl": "",
       "ghPageUrl": "https://simonjkaris.github.io/studio-launcher/apps/sjkorg-googlecleanup/",
       "cloudUrl": "https://simonjkaris.github.io/studio-launcher/apps/sjkorg-googlecleanup/",
-      "lanUrl": "http://192.168.129.181:5226/",
+      "lanUrl": "http://192.168.0.77:5226/",
       "hostType": "ghpages",
       "launchUrl": "https://simonjkaris.github.io/studio-launcher/apps/sjkorg-googlecleanup/"
     },
@@ -325,7 +325,7 @@
       "autoCloudUrl": "https://simonmable.netlify.app/",
       "ghPageUrl": "",
       "cloudUrl": "https://simonmable.netlify.app/",
-      "lanUrl": "http://192.168.129.181:5294/",
+      "lanUrl": "http://192.168.0.77:5294/",
       "hostType": "cloud",
       "launchUrl": "https://simonmable.netlify.app/"
     },
@@ -345,7 +345,7 @@
       "autoCloudUrl": "",
       "ghPageUrl": "https://simonjkaris.github.io/studio-launcher/apps/sjkorg-projectboards/",
       "cloudUrl": "https://simonjkaris.github.io/studio-launcher/apps/sjkorg-projectboards/",
-      "lanUrl": "http://192.168.129.181:5493/",
+      "lanUrl": "http://192.168.0.77:5493/",
       "hostType": "ghpages",
       "launchUrl": "https://simonjkaris.github.io/studio-launcher/apps/sjkorg-projectboards/"
     },
@@ -385,9 +385,29 @@
       "autoCloudUrl": "",
       "ghPageUrl": "https://simonjkaris.github.io/studio-launcher/apps/z-avalon-drinks-menu/",
       "cloudUrl": "https://simonjkaris.github.io/studio-launcher/apps/z-avalon-drinks-menu/",
-      "lanUrl": "http://192.168.129.181:5284/",
+      "lanUrl": "http://192.168.0.77:5284/",
       "hostType": "ghpages",
       "launchUrl": "https://simonjkaris.github.io/studio-launcher/apps/z-avalon-drinks-menu/"
+    },
+    {
+      "id": "Z-BOWERACCOUNTING",
+      "folder": "Z-BOWERACCOUNTING",
+      "slug": "z-boweraccounting",
+      "label": "Z BOWERACCOUNTING",
+      "group": "OTHER",
+      "color": "#C8B6EE",
+      "isExt": false,
+      "finalized": false,
+      "port": "5797",
+      "hasLocalApi": true,
+      "canPublishGh": true,
+      "webReady": true,
+      "autoCloudUrl": "",
+      "ghPageUrl": "",
+      "cloudUrl": "",
+      "lanUrl": "http://192.168.0.77:5797/",
+      "hostType": "lan",
+      "launchUrl": "http://192.168.0.77:5797/"
     },
     {
       "id": "EXT-AUSPOSTBRIDGE",
@@ -510,5 +530,5 @@
       "launchUrl": ""
     }
   ],
-  "buildVersion": "2026-12-28T12:06:45.017Z"
+  "buildVersion": "2026-12-30T04:23:34.176Z"
 }
